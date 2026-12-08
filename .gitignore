@@ -27,3 +27,6 @@ data/popular.json
 Screenshot*.png
 Instagram post - new website/
 Book Club Website Handbook.pdf
+
+# Full-size originals of team photos (the website uses the cropped copies in assets/img/team/)
+team photos (originals)/
