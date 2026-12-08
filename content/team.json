@@ -121,38 +121,6 @@
     {
       "name": "Hari Chandana",
       "photo": "assets/img/team/yharichandana.jpg"
-    },
-    {
-      "name": "Aabha",
-      "photo": "assets/img/team/aabha.jpg"
-    },
-    {
-      "name": "Devansh",
-      "photo": "assets/img/team/devansh.jpg"
-    },
-    {
-      "name": "Khushi",
-      "photo": "assets/img/team/khushi.jpg"
-    },
-    {
-      "name": "Krishang",
-      "photo": "assets/img/team/krishang.jpg"
-    },
-    {
-      "name": "Naman",
-      "photo": "assets/img/team/naman.jpg"
-    },
-    {
-      "name": "Shriya",
-      "photo": "assets/img/team/shriya.jpg"
-    },
-    {
-      "name": "Yuvan",
-      "photo": "assets/img/team/yuvan.jpg"
-    },
-    {
-      "name": "Yuvraj",
-      "photo": "assets/img/team/yuvraj.jpg"
     }
   ],
   "past": [
@@ -393,11 +361,11 @@
       "secretaries": [
         {
           "name": "Aabha",
-          "photo": ""
+          "photo": "assets/img/past/aabha.jpg"
         },
         {
           "name": "Devansh Bansal",
-          "photo": ""
+          "photo": "assets/img/past/devansh-bansal.jpg"
         },
         {
           "name": "Dhruv",
@@ -405,11 +373,11 @@
         },
         {
           "name": "Khushi Tiwari",
-          "photo": ""
+          "photo": "assets/img/past/khushi-tiwari.jpg"
         },
         {
           "name": "Krishang",
-          "photo": ""
+          "photo": "assets/img/past/krishang.jpg"
         },
         {
           "name": "Moni Dutt",
@@ -425,7 +393,7 @@
         },
         {
           "name": "Shriya Garg",
-          "photo": ""
+          "photo": "assets/img/past/shriya-garg.jpg"
         },
         {
           "name": "Sowmya Thottempudi",
@@ -437,11 +405,11 @@
         },
         {
           "name": "Yuvan Gorani",
-          "photo": ""
+          "photo": "assets/img/past/yuvan-gorani.jpg"
         },
         {
           "name": "Yuvraj Singh",
-          "photo": ""
+          "photo": "assets/img/past/yuvraj-singh.jpg"
         },
         {
           "name": "Shubham Maurya",
